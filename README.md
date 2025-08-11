@@ -1,1 +1,8 @@
-# Erik-Sisalima
+## Hey 👋, This is Erik Sisalima
+[![Gmail Badge](https://img.shields.io/badge/-erikjsisalima@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:erikjsisalima@gmail.com)](mailto:erikjsisalima@gmail.com) 
+[![Linkedin Badge](https://img.shields.io/badge/-eriksisalima-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/eriksisalima/)](https://www.linkedin.com/in/eriksisalima/) [![Github Badge](https://img.shields.io/badge/-Erikjsisalima-grey?style=flat&logo=github&logoColor=white&link=https://github.com/Erikjsisalima/)](https://www.github.com/Erikjsisalima/) <p align='left'>Eager and determined to face the next challenge, Excited for what's in store for me. Works great in a high-pressure environment with a passion to help build others to reach higher levels. Skills currently working on are SQL, Power BI, Tableau, Spreadsheet analysis. I love playing volleyball and soccer, singing to my family is a hobby of mine as well as having teatime and long walks in autumn weather. Not a fan of the heat. </p><p align='left'> You can view my resume <a href='https://docs.google.com/document/d/1JmnVUxTKemnMRTL56Y76uCFO7tXIpnfnmAHjLq4KBTo/edit?tab=t.0 ' target=_blank><u>here</u>.</a></p>
+## Some of my Github Stats
+<p align=left> <img src=https://komarev.com/ghpvc/?username=Erikjsisalima alt=Erikjsisalima /> </p>
+
+[![Github stats](https://github-readme-stats.vercel.app/api?username=Erikjsisalima&show_icons=true&include_all_commits=true)](https://github.com/Erikjsisalima/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Erikjsisalima&layout=compact)](https://github.com/Erikjsisalima/github-readme-stats)
